@@ -4,3 +4,4 @@
 - [NC COVID Support (map)](https://nccovidsupport.org/)
 - [FOIA](https://www.foia.gov/)
 - [Civic Tech Field Guide](https://civictech.guide/)
+- [NYC free tax prep site data](https://catalog.data.gov/dataset/nyc-free-tax-prep-sites)
